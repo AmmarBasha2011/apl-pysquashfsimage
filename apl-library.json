@@ -1,0 +1,20 @@
+{
+  "name": "pysquashfsimage",
+  "package": "PySquashfsImage",
+  "version": "1.0.0",
+  "title": "مكتبة pysquashfsimage — مكتبة PySquashfsImage للغة APL للغة APL",
+  "description": "مكتبة PySquashfsImage للغة APL. كلمات عربية للغة APL تلف حزمة PySquashfsImage.",
+  "entry": "pysquashfsimage_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PySquashfsImage"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysquashfsimage"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysquashfsimage"
+}
