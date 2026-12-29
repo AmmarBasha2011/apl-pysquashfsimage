@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pysquashfsimage للغة APL
 
 مكتبة PySquashfsImage للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `PySquashfsImage`.
